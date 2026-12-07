@@ -1,30 +1,36 @@
-Student Result Management System
-1. Project Overview
-The Student Result Management System is a web-based application created with HTML, CSS, and JavaScript. It uses modern JavaScript features, DOM manipulation, event listeners, and browser LocalStorage to manage student academic information. Users can enter student details, record subject-wise marks, and view calculated results. The application automatically determines total scores, average marks, and grades. It also includes searching, filtering, and record management facilities. All student data is stored in the browser, making it possible to access previously saved records even after refreshing the page.
-2. Features
-- Student Registration: Enter student names, IDs, and academic details.
-- Marks Entry: Input marks for different subjects.
-- Automatic Grade Calculation: Generate grades based on obtained marks.
-- Result Summary: Show total and average marks for each student.
-- Live Search: Find student records using names or IDs.
-- Grade-Based Filter: View students according to their grades.
-- Record Management: Remove unwanted student information.
-- ID Verification: Check existing IDs before adding new records.
-- Class Performance: Show the average performance of the entire class.
-- Data Saving: Keep records stored through browser LocalStorage.
-- Responsive Layout: Make the application suitable for different screen sizes.
-3. Project Structure
-Student-Result-Management/
+
+# Student Result Management System
+
+## 📌 Project Overview
+
+The Student Result Management System is a web-based application developed using HTML5, CSS3, and JavaScript. It helps manage student academic information and maintain examination records. Users can add student details, enter subject marks, and generate results with total marks, average scores, and grades.
+
+The system simplifies the result management process by reducing manual calculations and organizing student records. It also uses browser LocalStorage to save information for future access.
+
+## ✨ Features
+
+- **Add Student:** Register new students with necessary details.
+- **Student Records:** Display stored student information.
+- **Marks Entry:** Enter marks for individual subjects.
+- **Result Calculation:** Automatically calculate total and average marks.
+- **Grade Generation:** Assign grades based on obtained marks.
+- **Search Student:** Find records by student name or ID.
+- **Grade Filter:** Sort student records according to grades.
+- **Delete Student:** Remove selected student information.
+- **Duplicate ID Check:** Prevent repeated Student IDs.
+- **Class Average:** Show the average performance of the class.
+- **Data Storage:** Save records using browser LocalStorage.
+- **Form Validation:** Check input information before submission.
+
+## 📁 Project Structure
+
+```text
+student-result-management/
 │
 ├── index.html
-│   └── Creates the webpage structure,
-│       student form and result section.
-│
 ├── style.css
-│   └── Controls page appearance,
-│       layout, colors and responsiveness.
+├── script.js
 │
-└── script.js
-    └── Handles student records,
-        mark calculations, searching,
-        filtering and data storage.
+└── README.md
+```
+
